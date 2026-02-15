@@ -10,5 +10,10 @@ readme = "README.md"
 keywords = ["ctf", "zip", "encryption", "forensics"]
 categories = ["command-line-utilities"]
 
+[[bin]]
+name = "zip_pseudo_enc"
+path = "src/main.rs"
+
 [dependencies]
+clap = { version = "4.5.58", features = ["derive"] }
 memmap2 = "0.9.9"
