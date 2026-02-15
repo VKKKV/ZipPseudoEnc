@@ -27,7 +27,7 @@ The executable will be located at `target/release/zip_pseudo_enc`.
 ## Usage
 
 ```bash
-cargo run -- <option> <file>
+./zip_pseudo_enc <option> <file>
 ```
 
 ### Options:
@@ -37,12 +37,12 @@ cargo run -- <option> <file>
 ### Example:
 To recover a pseudo-encrypted file:
 ```bash
-cargo run -- r secret.zip
+./zip_pseudo_enc r secret.zip
 ```
 
 To fake encrypt a file:
 ```bash
-cargo run -- e normal.zip
+./zip_pseudo_enc e normal.zip
 ```
 
 ## How it Works
