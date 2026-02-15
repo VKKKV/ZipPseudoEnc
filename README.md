@@ -12,6 +12,7 @@ ZipPseudoEnc is a lightweight tool designed for CTF (Capture The Flag) participa
 Ensure you have [Rust](https://www.rust-lang.org/) and `cargo` installed.
 
 1. Clone the repository:
+
    ```bash
    git clone https://github.com/vkkkv/ZipPseudoEnc.git
    cd ZipPseudoEnc
@@ -27,22 +28,26 @@ The executable will be located at `target/release/zip_pseudo_enc`.
 ## Usage
 
 ```bash
-./zip_pseudo_enc <option> <file>
+./zip_pseudo_enc [-e | -r] <file>
 ```
 
 ### Options:
-- `e`: Perform fake encryption (set encryption bit).
-- `r`: Recover a pseudo-encrypted ZIP (unset encryption bit).
+
+- `-e`, `--encrypt`: Perform fake encryption (set encryption bit).
+- `-r`, `--recover`: Recover a pseudo-encrypted ZIP (unset encryption bit).
 
 ### Example:
+
 To recover a pseudo-encrypted file:
+
 ```bash
-./zip_pseudo_enc r secret.zip
+./zip_pseudo_enc -r secret.zip
 ```
 
 To fake encrypt a file:
+
 ```bash
-./zip_pseudo_enc e normal.zip
+./zip_pseudo_enc -e normal.zip
 ```
 
 ## How it Works
@@ -52,4 +57,3 @@ The tool searches for the Central Directory File Header signature (`0x504B0102`)
 ## License
 
 Licensed under GPLv3
-
